@@ -1,9 +1,21 @@
 {
-  "updated_at": "2026-12-18T01:52:03+00:00",
+  "updated_at": "2026-12-18T07:27:48+00:00",
   "items": [
     {
+      "title": "المنخفض الجوي ينحسر شرقاً والحرارة أدنى من معدلاتها في سوريا",
+      "description": "تتراجع فعالية المنخفض الجوي الذي يؤثر على سوريا مع تحركه باتجاه شرق البلاد، اليوم ‏الجمعة، فيما تبقى درجات الحرارة أدنى من معدلاتها السنوية بنحو 3 إلى 5 درجات مئوية، ‏نتيجة استمرار تأثير الكتلة الهوائية الباردة المرافقة له.‏",
+      "url": "https://sana.sy/locals/2668311/",
+      "source": "سانا",
+      "source_home": "https://sana.sy",
+      "feed": "سانا",
+      "published_at": "2026-12-18T06:09:19+00:00",
+      "province": "أخبار عامة",
+      "image_url": "https://sana.sy/wp-content/uploads/2026/12/photo_2026-12-18_09-02-09.jpg",
+      "local_image_url": "images/news/515edfb23540c5b94b030bcf.webp"
+    },
+    {
       "title": "دعوات في مجلس الأمن لانسحاب إسرائيل من سوريا بعد استهداف قوات أممية - الشرق",
-      "description": "دعوات في مجلس الأمن لانسحاب إسرائيل من سوريا بعد استهداف قوات أممية الشرق.. لا تتوفر تفاصيل كافية في موجز المصدر؛ افتح الرابط الأصلي لقراءة الخبر كاملًا.",
+      "description": "دعوات في مجلس الأمن لانسحاب إسرائيل من سوريا بعد استهداف قوات أممية الشرق. لا تتوفر تفاصيل كافية في موجز المصدر؛ افتح الرابط الأصلي لقراءة الخبر كاملًا.",
       "url": "https://asharq.com/politics/206594/دعوات-في-مجلس-الأمن-لانسحاب-إسرائيل-من-جنوب-سوريا/",
       "source": "الشرق",
       "source_home": "https://asharq.com",
@@ -26,12 +38,14 @@
     {
       "title": "منتخب سوريا لألعاب القوى يبدأ غداً معسكراً تدريبياً في الكويت",
       "description": "منتخب سوريا لألعاب القوى يبدأ غداً معسكراً تدريبياً في الكويت سانا. لا تتوفر تفاصيل كافية في موجز المصدر؛ افتح الرابط الأصلي لقراءة الخبر كاملًا.",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3Wkx0anVoTy04QTA1SUNHNGdyeXJVUDdPbm9vcHhURm0waE5SUEhSM3FsOGQ1VkFaZXU3T2tTa1BKMGRuZHRXb0dXOUJyeUlQUkhNcV93?oc=5",
+      "url": "https://sana.sy/sport/syrian-sport/2667621/",
       "source": "سانا",
       "source_home": "https://sana.sy",
       "feed": "سانا",
       "published_at": "2026-12-17T14:11:25+00:00",
-      "province": "أخبار عامة"
+      "province": "أخبار عامة",
+      "image_url": "https://sana.sy/wp-content/uploads/2026/12/image_2026-12-17_15-45-34-Copy-1024x683.png",
+      "local_image_url": "images/news/c86e59c696f61a091ec56558.webp"
     },
     {
       "title": "‘The revolution must continue’: Manbij’s unfulfilled aspirations",
